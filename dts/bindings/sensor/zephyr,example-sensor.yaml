@@ -14,7 +14,7 @@ description: |
 
 compatible: "zephyr,example-sensor"
 
-include: base.yaml
+include: sensor-device.yaml
 
 properties:
   input-gpios:
